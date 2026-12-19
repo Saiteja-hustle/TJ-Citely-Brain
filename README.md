@@ -43,7 +43,7 @@ The full list will be in `AGENTS.md`.
 - Read `index.md` first.
 - Never edit `raw/`.
 - Every claim names its source. No source, no line.
-- No client data in the brain.
+- No client data in the brain. A client name appears only as a labelled example.
 - Nothing ships by itself. A fix stays `drafted` until a person moves it.
 - Weak or conflicting evidence is shown as weak. Until the AI Overview text is captured, say "pattern seen on cited pages", not "the reason it was cited".
 - An LLM proposes. A person approves and pushes.
