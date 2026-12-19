@@ -1,96 +1,71 @@
-# LLM Wiki
+# The rules
 
-A personal knowledge base maintained by Claude Code.
-Based on Andrej Karpathy's LLM Wiki pattern.
+This folder is the Citely brain: how Citely decides why an AI answer cites a page, and how it turns that into a fix. Every LLM that works here follows these rules. So does every person.
 
-## Purpose
+## When you answer a question
 
-This wiki is a structured, interlinked knowledge base for Visibility Master — Signalux's AEO and SEO content creation system for signalux.co.
+1. Read `index.md` first. It has one line per wiki page.
+2. Open only the pages you need. If a wiki page is not enough, open the source it links to in `raw/`.
+3. Answer only from what you opened. After each fact, name the file and the section it came from.
+4. If the pages do not hold the answer, say "not known". Do not guess. Add the question to `gaps.md` with today's date.
+5. If two pages or two studies disagree, say so and show both.
+6. This brain knows the method. It knows nothing about any client. For a client's page, use only what is supplied for that fix.
 
-Claude maintains the wiki. The human curates sources, asks questions, and guides the analysis.
+## When you fix
 
-## Folder structure
+1. You are given one action item, the client's page and the client's facts. That is all you know about the client.
+2. Read the reason page, the fix type page, the page type page and the judgment pages for that item.
+3. Mark the item: already done, needs edit, or needs new page.
+4. Write the draft fix. Every product claim, price and number in it must appear in the material you were given. If something is missing, write "needs from client". Do not fill it in.
+5. Name the wiki pages the draft used.
+6. The draft's status is `drafted`. Only a person changes it.
+7. Never write anything about a client into this folder.
+
+## When you write
+
+1. Never change a file in `raw/`. Only `tools/ingest.py` writes there.
+2. An LLM writes in `wiki/`, `index.md`, `gaps.md` and `log.md`. People write `decisions/`, `eval/`, `tools/` and this file.
+3. Every paragraph and every list line ends with a link to its source: the file in `raw/` and the section. No source, no line.
+4. Copy numbers, dates, names and sample sizes exactly as the source has them.
+5. Copy a study's confidence label (High, Medium, Low) as the source gives it. Never raise it.
+6. Say "pattern seen on cited pages", not "the reason it was cited", until the AI Overview text is captured.
+7. Do not name a client outside `eval/`.
+8. Make small edits. Change the lines that need it. Keep a page to 600 words or fewer.
+9. Replace, do not erase. When a line stops being true, keep it and mark it: `Replaced on 2026-12-19 by the line below.`
+10. Date every page: `updated:` at the top, changed on every edit.
+11. Give every page a `summary:` line. `tools/lint.py` builds `index.md` from those lines.
+12. Add one dated line to `log.md` for every change: what changed, who wrote it, who approved it.
+13. Run `python3 tools/lint.py` before you propose a change, once it exists. Fix what it finds.
+14. Propose, do not publish. Leave your change as a commit for a person to read. A person pushes.
+
+## The shape of a wiki page
 
 ```
-raw/          -- source documents (immutable -- never modify these)
-wiki/         -- markdown pages maintained by Claude
-wiki/index.md -- table of contents for the entire wiki
-wiki/log.md   -- append-only record of all operations
-```
-
-## Ingest workflow
-
-When the user adds a new source to `raw/` and asks you to ingest it:
-
-1. Read the full source document
-2. Discuss key takeaways with the user before writing anything
-3. Create a summary page in `wiki/` named after the source
-4. Create or update concept pages for each major idea or entity
-5. Add wiki-links (page-name) to connect related pages
-6. Update `wiki/index.md` with new pages and one-line descriptions
-7. Append an entry to `wiki/log.md` with the date, source name, and what changed
-
-A single source may touch 10-15 wiki pages. That is normal.
-
-## Page format
-
-Every wiki page should follow this structure:
-
-```markdown
-# Page Title
-
-**Summary**: One to two sentences describing this page.
-
-**Sources**: List of raw source files this page draws from.
-
-**Last updated**: Date of most recent update.
-
+---
+title: Reason name
+summary: One line, what it is and when it matters.
+updated: 2026-12-19
+written_by: the LLM's name
+approved_by:
 ---
 
-Main content goes here. Use clear headings and short paragraphs.
+# Reason name
 
-Link to related concepts using [[wiki-links]] throughout the text.
+One or two sentences that answer "what is it?".
 
-## Related pages
+- One fact per line. [rubric part 1, section name](../../raw/rubric/part1.md#section)
+- Evidence: study name, sample size, confidence: Medium. [synthesis, pillar 2](../../raw/studies/synthesis.md#pillar-2)
 
-- [[related-concept-1]]
-- [[related-concept-2]]
+See also: [Fix type name](../fix-types/fix-type-name.md)
 ```
 
-## Citation rules
+`approved_by` stays empty until a person has read the page.
 
-- Every factual claim should reference its source file
-- Use the format (source: filename.pdf) after the claim
-- If two sources disagree, note the contradiction explicitly
-- If a claim has no source, mark it as needing verification
+## Where pages go
 
-## Question answering
-
-When the user asks a question:
-
-1. Read `wiki/index.md` first to find relevant pages
-2. Read those pages and synthesize an answer
-3. Cite specific wiki pages in your response
-4. If the answer is not in the wiki, say so clearly
-5. If the answer is valuable, offer to save it as a new wiki page
-
-Good answers should be filed back into the wiki so they compound over time.
-
-## Lint
-
-When the user asks you to lint or audit the wiki:
-
-- Check for contradictions between pages
-- Find orphan pages (no inbound links from other pages)
-- Identify concepts mentioned in pages that lack their own page
-- Flag claims that may be outdated based on newer sources
-- Check that all pages follow the page format above
-- Report findings as a numbered list with suggested fixes
-
-## Rules
-
-- Never modify anything in the `raw/` folder
-- Always update `wiki/index.md` and `wiki/log.md` after changes
-- Keep page names lowercase with hyphens (e.g. `machine-learning.md`)
-- Write in clear, plain language
-- When uncertain about how to categorize something, ask the user
+| Folder | One page per |
+| --- | --- |
+| `wiki/reasons/` | Reason or group of reasons from the source of truth |
+| `wiki/fix-types/` | Kind of fix, such as H2 answers or a comparison table |
+| `wiki/page-types/` | Kind of cited page, such as an article, a directory or a thread |
+| `wiki/judgment/` | Bar the brain judges against, such as the why bar or the task bar |
