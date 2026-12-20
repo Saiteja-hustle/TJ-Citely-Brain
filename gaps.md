@@ -15,3 +15,4 @@ Tj's call, 2026-12-20. This is the biggest gap in the brain.
 ## Open
 
 - 2026-12-20 · Technical has no judgment bar. The rubric parks it until Tj has real Why and Task rows for it. Until then, do not judge a Technical fix against a taste bar. [rubric, Technical parked](raw/rubric/rubric-v1.md#technical--parked)
+- 2026-12-20 · Only 3 fix types exist (rewrite the homepage opening, add an FAQ from thread questions, submit to a directory), because those are the only fixes Tj's rubric shows. Other fixes have no page yet. Add a fix type when a real item needs one. Directory submission has no matching reason page. [rubric, TASK bar](raw/rubric/rubric-v1.md#task-bar)
