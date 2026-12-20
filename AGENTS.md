@@ -29,7 +29,7 @@ This folder is the Citely brain: how Citely decides why an AI answer cites a pag
 4. Copy numbers, dates, names and sample sizes exactly as the source has them.
 5. Copy a study's confidence label (High, Medium, Low) as the source gives it. Never raise it.
 6. Say "pattern seen on cited pages", not "the reason it was cited", until the AI Overview text is captured.
-7. Do not name a client outside `eval/`.
+7. A client name may appear only as a labelled example, never as the subject of a page or a rule.
 8. Make small edits. Change the lines that need it. Keep a page to 600 words or fewer.
 9. Replace, do not erase. When a line stops being true, keep it and mark it: `Replaced on 2026-12-19 by the line below.`
 10. Date every page: `updated:` at the top, changed on every edit.

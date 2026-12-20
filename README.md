@@ -4,7 +4,7 @@ How Citely decides why an AI answer cites a page, and how it turns that into a f
 
 It holds the method, never a client. CursorClip, Nelax and every client after them live in their own workspaces. A client's page and action item are brought in on the day of a fix and are never stored here.
 
-**Where it stands on 19 Dec 2026:** the skeleton only. No sources are in `raw/` yet and no wiki page is written. The plan is in the Citely brain mini PRD.
+**Where it stands on 19 Dec 2026:** the skeleton, three sources in `raw/` (the 84 reasons, the evidence pack, the rubric) and `tools/lint.py`. No wiki page is written yet. The plan is in the Citely brain mini PRD.
 
 ## How it works
 
@@ -43,7 +43,7 @@ The full list will be in `AGENTS.md`.
 - Read `index.md` first.
 - Never edit `raw/`.
 - Every claim names its source. No source, no line.
-- No client data in the brain.
+- No client data in the brain. A client name appears only as a labelled example.
 - Nothing ships by itself. A fix stays `drafted` until a person moves it.
 - Weak or conflicting evidence is shown as weak. Until the AI Overview text is captured, say "pattern seen on cited pages", not "the reason it was cited".
 - An LLM proposes. A person approves and pushes.
