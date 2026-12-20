@@ -4,7 +4,7 @@ How Citely decides why an AI answer cites a page, and how it turns that into a f
 
 It holds the method, never a client. CursorClip, Nelax and every client after them live in their own workspaces. A client's page and action item are brought in on the day of a fix and are never stored here.
 
-**Where it stands on 19 Dec 2026:** the skeleton, three sources in `raw/` (the 84 reasons, the evidence pack, the rubric) and `tools/lint.py`, plus all 84 reason pages (R001 to R084). Fix types, page types and the judgment pages are next. The plan is in the Citely brain mini PRD.
+**Where it stands on 19 Dec 2026:** the skeleton, three sources in `raw/` (the 84 reasons, the evidence pack, the rubric) and `tools/lint.py`, plus all 84 reason pages (R001 to R084). plus 4 judgment pages (the Why bar, its examples, the Task bar and the confidence vocabulary). Fix types and page types are next. The plan is in the Citely brain mini PRD.
 
 ## How it works
 

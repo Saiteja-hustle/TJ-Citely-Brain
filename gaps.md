@@ -14,4 +14,4 @@ Tj's call, 2026-12-20. This is the biggest gap in the brain.
 
 ## Open
 
-Nothing yet.
+- 2026-12-20 · Technical has no judgment bar. The rubric parks it until Tj has real Why and Task rows for it. Until then, do not judge a Technical fix against a taste bar. [rubric, Technical parked](raw/rubric/rubric-v1.md#technical--parked)
