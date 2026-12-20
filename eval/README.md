@@ -28,4 +28,4 @@ To test the brain itself, run the same input twice, once with the brain and once
 
 ## Cases so far
 
-Three pairs from Tj's blog posts are in [eval/pairs/](pairs/README.md) (batch 1 of 4). Tj has not yet marked which pairs he approves.
+Three pairs from Tj's blog posts are in [eval/pairs/](pairs/README.md) (batches 1 and 2 of 4, six pairs). Tj has not yet marked which pairs he approves.

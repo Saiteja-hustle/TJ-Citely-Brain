@@ -12,3 +12,4 @@ One dated line per change: date · what changed · who wrote it · who approved 
 - 2026-12-20 · Wrote 3 page types and 3 fix types (from the rubric pass examples), a How to use it section in `README.md`, and a gap for missing fix types · Claude, asked by Tj · approved by: not yet
 - 2026-12-20 · Wrote the eval procedure in `eval/README.md` and made `eval/pairs/` for Tj's golden pairs. No cases written: Tj writes the pairs from his own blog posts · Claude, asked by Tj · approved by: not yet
 - 2026-12-20 · Filed Tj's golden pairs batch 1 (posts 1 to 3, redone: no chat links, no pasted third-party answers) in `eval/pairs/`, wording unchanged · Claude, given by Tj · approved by: not yet
+- 2026-12-20 · Filed Tj's golden pairs batch 2 (posts 4 to 6) in `eval/pairs/`, wording unchanged · Claude, given by Tj · approved by: not yet
