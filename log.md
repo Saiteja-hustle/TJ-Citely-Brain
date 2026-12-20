@@ -14,3 +14,4 @@ One dated line per change: date · what changed · who wrote it · who approved 
 - 2026-12-20 · Filed Tj's golden pairs batch 1 (posts 1 to 3, redone: no chat links, no pasted third-party answers) in `eval/pairs/`, wording unchanged · Claude, given by Tj · approved by: not yet
 - 2026-12-20 · Filed Tj's golden pairs batch 2 (posts 4 to 6) in `eval/pairs/`, wording unchanged · Claude, given by Tj · approved by: not yet
 - 2026-12-20 · Filed Tj's golden pairs batch 3 (posts 7 to 9) in `eval/pairs/`, wording unchanged · Claude, given by Tj · approved by: not yet
+- 2026-12-20 · Filed Tj's golden pair 10 (best AI SEO tools, Tj flags its prices as less verified) in `eval/pairs/`, wording unchanged · Claude, given by Tj · approved by: not yet
