@@ -89,6 +89,18 @@ One line per wiki page. Read this first, then open only the pages you need.
 - [Claude's web-search connector calls the Brave Search API — a page unreachable to Brave is unreachable to Claude's live citations](wiki/reasons/r083-claudes-web-search-connector-calls-the-brave-search.md): R083 · Technical AEO · direction helps (prerequisite) / gate · confidence Medium-High
 - [Rich-result schema is a CTR/eligibility lever, not a ranking factor (pre-AI baseline)](wiki/reasons/r084-rich-result-schema-is-a-ctreligibility-lever-not-a.md): R084 · Technical AEO · direction helps (CTR, pre-AI, classic SERP) — not evidence for AI citation specifically · confidence Medium
 
+## Fix types
+
+- [Fix type: submit to a directory](wiki/fix-types/directory-submission.md): The fix for a brand-mention item where a listing feeds many lines of the AI answer and the client is not in it.
+- [Fix type: add an FAQ built from real thread questions](wiki/fix-types/faq-from-thread-questions.md): The fix for a discussion item where the cited page has an FAQ that matches what buyers ask in threads and the client page does not answer them.
+- [Fix type: rewrite the homepage opening with a best-for sentence](wiki/fix-types/homepage-opening-best-for.md): The fix for an article item where the AI lifts a plain best-for line from each tool and the client has none to quote.
+
+## Page types
+
+- [Page type: article](wiki/page-types/article.md): What a passing Why looks like when the cited source is an article. Read for any item whose cited page is an article.
+- [Page type: brand mention](wiki/page-types/brand-mention.md): What a passing Why looks like when the cited source is a third-party listing or directory that mentions the brand. Read for any item whose cited page is a listing.
+- [Page type: discussion](wiki/page-types/discussion.md): What a passing Why looks like when the cited source is a thread or discussion. Read for any item whose cited page is a Reddit or forum thread.
+
 ## Judgment
 
 - [Confidence vocabulary](wiki/judgment/confidence-vocabulary.md): How Tj states confidence: plain fact when observed, a hedge only on the uncertain clause.

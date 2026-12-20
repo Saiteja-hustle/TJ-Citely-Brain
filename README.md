@@ -4,7 +4,7 @@ How Citely decides why an AI answer cites a page, and how it turns that into a f
 
 It holds the method, never a client. CursorClip, Nelax and every client after them live in their own workspaces. A client's page and action item are brought in on the day of a fix and are never stored here.
 
-**Where it stands on 19 Dec 2026:** the skeleton, three sources in `raw/` (the 84 reasons, the evidence pack, the rubric) and `tools/lint.py`, plus all 84 reason pages (R001 to R084). plus 4 judgment pages (the Why bar, its examples, the Task bar and the confidence vocabulary). Fix types and page types are next. The plan is in the Citely brain mini PRD.
+**Where it stands on 19 Dec 2026:** the skeleton, three sources in `raw/` (the 84 reasons, the evidence pack, the rubric) and `tools/lint.py`, plus all 84 reason pages (R001 to R084). plus 4 judgment pages (the Why bar, its examples, the Task bar and the confidence vocabulary). plus 3 fix types and 3 page types, all taken from the pass examples in the rubric. That is enough to run a first fix. The plan is in the Citely brain mini PRD.
 
 ## How it works
 
@@ -35,6 +35,13 @@ To answer, the LLM does not read every page. It reads `index.md`, opens the few 
 | `tools/` | `ingest.py` and `lint.py` | A person |
 
 The wiki folders and `tools/` hold only a `.gitkeep` until their stage is built. The build order is in the mini PRD.
+
+## How to use it
+
+1. Add this folder to the Claude desktop project that holds the client's page and facts (the + menu, "Add folder").
+2. Tell Claude: "Read CLAUDE.md. Then fix this action item: (paste the phase 4 reasoning and action). The client's page and facts are in this project."
+3. Claude reads `index.md`, opens the reason, fix type, page type and judgment pages it needs, and writes a draft. The draft is marked `drafted`, names the wiki pages it used, and says "needs from client" where a fact is missing.
+4. You read it. Only you mark it shipped.
 
 ## The rules, in short
 
