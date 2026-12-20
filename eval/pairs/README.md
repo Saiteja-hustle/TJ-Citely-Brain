@@ -4,7 +4,7 @@ Tj's golden pairs. One file per pair. Made by Tj's Claude project from his own b
 
 Each file has: Kind, Live post URL, Input (the brief, summarised), My corrections, Output (the live post as markdown, wording unchanged), What makes it good.
 
-## Files so far (batches 1 to 3 of 4, posts 1 to 9)
+## Files so far (posts 1 to 10 so far)
 
 - [write-new-article-aeo-vs-geo-vs-seo.md](write-new-article-aeo-vs-geo-vs-seo.md)
 - [write-new-article-track-brand-mentions-in-ai-search.md](write-new-article-track-brand-mentions-in-ai-search.md)
@@ -16,5 +16,6 @@ Each file has: Kind, Live post URL, Input (the brief, summarised), My correction
 - [write-new-article-fix-keyword-cannibalization.md](write-new-article-fix-keyword-cannibalization.md)
 - [write-new-article-topic-clusters-and-pillar-pages.md](write-new-article-topic-clusters-and-pillar-pages.md)
 - [write-new-article-optimize-content-for-ai-search.md](write-new-article-optimize-content-for-ai-search.md)
+- [write-new-article-best-ai-seo-tools-by-price.md](write-new-article-best-ai-seo-tools-by-price.md) (Tj's own caution: published without checking the flagged prices, so its facts are less verified than the others)
 
-Batch 4 (posts 10 to 17) is not in yet. Tj has not yet marked which pairs he approves.
+Posts 11 to 17 are not in yet. Tj has not yet marked which pairs he approves.
