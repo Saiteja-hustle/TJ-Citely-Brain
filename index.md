@@ -88,3 +88,10 @@ One line per wiki page. Read this first, then open only the pages you need.
 - [Key information must be in plain HTML, not images, PDFs or complex rendering (Microsoft)](wiki/reasons/r082-key-information-must-be-in-plain-html-not-images-pdfs.md): R082 · Technical AEO · direction helps · confidence High
 - [Claude's web-search connector calls the Brave Search API — a page unreachable to Brave is unreachable to Claude's live citations](wiki/reasons/r083-claudes-web-search-connector-calls-the-brave-search.md): R083 · Technical AEO · direction helps (prerequisite) / gate · confidence Medium-High
 - [Rich-result schema is a CTR/eligibility lever, not a ranking factor (pre-AI baseline)](wiki/reasons/r084-rich-result-schema-is-a-ctreligibility-lever-not-a.md): R084 · Technical AEO · direction helps (CTR, pre-AI, classic SERP) — not evidence for AI citation specifically · confidence Medium
+
+## Judgment
+
+- [Confidence vocabulary](wiki/judgment/confidence-vocabulary.md): How Tj states confidence: plain fact when observed, a hedge only on the uncertain clause.
+- [The Task bar](wiki/judgment/task-bar.md): What a passing Task is: one concrete change built from the cited source's trait and the client's own gap. With pass and fail examples.
+- [The Why bar: pass and fail examples](wiki/judgment/why-bar-examples.md): Tj's pass examples (Articles, Discussions, Brand mentions) and two fail examples. Compare a Why draft against these.
+- [The Why bar](wiki/judgment/why-bar.md): What a passing Why does, and the writing rules for Why text. Read before judging any reasoning.
