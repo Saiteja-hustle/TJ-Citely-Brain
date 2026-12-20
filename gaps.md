@@ -2,4 +2,16 @@
 
 Questions the brain could not answer, newest first: date · the question · what happened to it.
 
+## Pinned: the raw source holds reasons, not solutions
+
+Tj's call, 2026-12-20. This is the biggest gap in the brain.
+
+- **What we have:** `raw/rules/v3.md` has the 84 reasons. It says what to check and what the evidence is. It does not say in detail how to fix each one.
+- **What the brain needs:** detailed solutions for all 84 reasons, as a source of truth in `raw/`. Each reason gets its own solution, written as its own wiki page, so the LLM can read and use it.
+- **Why it is not done now:** the goal is a working MVP first. We launch with the reasons, the fix types and the page types, then improve.
+- **When:** next version, after the MVP works.
+- **Until then:** a fix draft can say what to change from the fix type and page type pages, but it must not claim a detailed solution the brain does not have. Where a reason has no solution page, write "not known" and add the case below.
+
+## Open
+
 Nothing yet.
