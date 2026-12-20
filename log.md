@@ -5,3 +5,4 @@ One dated line per change: date · what changed · who wrote it · who approved 
 - 2026-12-19 · Cleared the old Signalux blog wiki from this repo (it stays in git history, last commit `87b7619`). Wrote the README, the rules and the empty folders · Claude, asked by Tj · approved by: not yet
 - 2026-12-19 · Copied `v3.md`, the evidence pack and `rubric-v1.md` into `raw/`, with their hashes in `raw/README.md`. Changed the client-name rule: a client name may appear only as a labelled example · Claude, asked by Tj · approved by: not yet
 - 2026-12-19 · Wrote `tools/lint.py` and `tools/test_lint.py` (18 checks, 0 failed), with three fixture pages in `tools/fixtures/` · Claude, asked by Tj · approved by: not yet
+- 2026-12-19 · Wrote 21 reason pages (R001 to R021, Article writing) in `wiki/reasons/`, each field copied word for word from `v3.md`. Index rebuilt by lint · Claude, asked by Tj · approved by: not yet
